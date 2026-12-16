@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797462010
+# Chart Data Extraction
+
+Automated extraction script and output report for TDS GA6 Question 2.
