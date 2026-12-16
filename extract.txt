@@ -1,0 +1,1 @@
+Automated agent script to fetch chart data from the interactive webpage, extract date codes and whole-dollar revenues, and format as a JSON object.
